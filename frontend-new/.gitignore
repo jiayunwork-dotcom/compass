@@ -14,6 +14,10 @@
 # production
 /build
 
+# Local store of the last accepted release's scripts + source maps, used by
+# `yarn analyze` after the build-and-upload packaging pipeline runs.
+/.release-analysis
+
 # misc
 .DS_Store
 .env.local
